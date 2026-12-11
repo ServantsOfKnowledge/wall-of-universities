@@ -1,5 +1,5 @@
 // Offline: keep a copy of every file after the first visit; data refreshes from the network when it can.
-const CACHE = 'wou-1';
+const CACHE = 'wou-2';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'index.html', 'style.css', 'app.js', 'geo.js', 'data/universities.json', 'data/world-universities.json', 'data/logos.json', 'data/photos.json', 'data/links.json', 'data/iima.json', 'assets/logo.svg', 'fonts/fonts.css']))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))));
 self.addEventListener('fetch', e => {

@@ -24,6 +24,7 @@ jobs:
         continue-on-error: true  # photos are extras too
       - run: python3 tools/world_universities.py --links data/world-universities.json data/universities.json data/links.json
         continue-on-error: true  # links to the sister walls are extras too
+        timeout-minutes: 25  # never let the extras eat the job's time limit and lose the refreshed map
       - run: pip install pillow && python3 tools/logos.py data/universities.json
         continue-on-error: true  # logos are extras too
       - run: |

@@ -81,20 +81,25 @@ def fetch(batch, classes, seen):
 
 def links(qids, out):
     """{university QID: [[QID, name, wall], ...]} for libraries and archives recorded as its part or run by it."""
-    found = {}
+    # The library and archive class trees, fetched once: a P279* path inside each batch query made the first run crawl.
+    kinds = {}
     for root, wall in LINK_ROOTS.items():
-        for i in range(0, len(qids), 400):
-            try:
-                rows = sparql(f'''SELECT DISTINCT ?u ?x ?xLabel WHERE {{ VALUES ?u {{ {' '.join('wd:' + q for q in qids[i:i + 400])} }}
-                  {{ ?x wdt:P361|wdt:P749|wdt:P127|wdt:P137 ?u }} UNION {{ ?u wdt:P355|wdt:P527|wdt:P1830 ?x }}
-                  ?x wdt:P31/wdt:P279* wd:{root} . SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul". }} }}''')
-            except urllib.error.HTTPError as error:
-                print('links batch failed', i, error, file=sys.stderr); continue
-            for b in rows:
-                u, x, name = qid(b['u']['value']), qid(b['x']['value']), b.get('xLabel', {}).get('value', '')
-                if not re.fullmatch(r'Q\d+', name) and [x, name, wall] not in found.setdefault(u, []):
-                    found[u].append([x, name, wall])
-            time.sleep(0.5)
+        for b in sparql(f'SELECT ?c WHERE {{ ?c wdt:P279* wd:{root} }}'):
+            kinds.setdefault(qid(b['c']['value']), wall)
+    found = {}
+    for i in range(0, len(qids), 300):
+        try:
+            rows = sparql(f'''SELECT DISTINCT ?u ?x ?c ?xLabel WHERE {{ VALUES ?u {{ {' '.join('wd:' + q for q in qids[i:i + 300])} }}
+              {{ ?x wdt:P361|wdt:P749|wdt:P127|wdt:P137 ?u }} UNION {{ ?u wdt:P355|wdt:P527|wdt:P1830 ?x }}
+              ?x wdt:P31 ?c . SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul". }} }}''')
+        except urllib.error.HTTPError as error:
+            print('links batch failed', i, error, file=sys.stderr); continue
+        for b in rows:
+            u, x, name, wall = qid(b['u']['value']), qid(b['x']['value']), b.get('xLabel', {}).get('value', ''), kinds.get(qid(b['c']['value']))
+            if wall and not re.fullmatch(r'Q\d+', name) and [x, name, wall] not in found.setdefault(u, []):
+                found[u].append([x, name, wall])
+        time.sleep(0.3)
+    found = {u: v for u, v in found.items() if v}
     json.dump({'source': 'Wikidata (CC0)', 'retrieved': date.today().isoformat(), 'links': found}, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(sum(map(len, found.values())), 'libraries and archives linked to', len(found), 'places')
 

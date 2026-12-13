@@ -3,6 +3,10 @@
 "from": "https://www.aau.edu.et/images/aauLogo.png",
 "src": "assets/logos/aau.png"
 },
+"aiims": {
+"from": "https://upload.wikimedia.org/wikipedia/commons/e/ee/AIIMS_New_Delhi.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+"src": "assets/logos/aiims.png"
+},
 "amu": {
 "from": "https://upload.wikimedia.org/wikipedia/commons/9/9c/ALMU-logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
 "src": "assets/logos/amu.jpg"
@@ -40,8 +44,8 @@
 "src": "assets/logos/bori.ico"
 },
 "cambridge": {
-"from": "https://www.cam.ac.uk/themes/upstream/cambridge_theme/favicon.ico",
-"src": "assets/logos/cambridge.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/University_of_Cambridge_logo.png/330px-University_of_Cambridge_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/cambridge.png"
 },
 "cern": {
 "from": "https://home.cern/wp-content/uploads/2026/05/cropped-favicon-cern-180x180.png",
@@ -56,8 +60,8 @@
 "src": "assets/logos/chula.png"
 },
 "coimbra": {
-"from": "https://www.uc.pt/favicon.ico",
-"src": "assets/logos/coimbra.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Seal_of_the_University_of_Coimbra.svg/330px-Seal_of_the_University_of_Coimbra.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/coimbra.png"
 },
 "conservatoire": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/LogoCNSMDP.svg/330px-LogoCNSMDP.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -72,7 +76,7 @@
 "src": "assets/logos/dhaka.ico"
 },
 "du": {
-"from": "https://www.du.ac.in/uploads/du/images/favicon/favicon-16x16.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Delhi_University%27s_official_logo.png/330px-Delhi_University%27s_official_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/du.png"
 },
 "edinburgh": {
@@ -196,8 +200,8 @@
 "src": "assets/logos/manchester.png"
 },
 "mcgill": {
-"from": "https://www.mcgill.ca/sites/all/themes/coltrane19/favicon.ico",
-"src": "assets/logos/mcgill.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mcgill_univ_ca_logo.png/330px-Mcgill_univ_ca_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/mcgill.png"
 },
 "melbourne": {
 "from": "https://icons.duckduckgo.com/ip3/www.unimelb.edu.au.ico",
@@ -292,8 +296,8 @@
 "src": "assets/logos/snu.png"
 },
 "sorbonne": {
-"from": "https://www.sorbonne-universite.fr/themes/custom/boots/favicon.ico",
-"src": "assets/logos/sorbonne.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Logo_of_Sorbonne_University.svg/330px-Logo_of_Sorbonne_University.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/sorbonne.png"
 },
 "stanford": {
 "from": "https://www.stanford.edu/icon1.png?icon1.2k3tekyi17a_q.png?dpl=1df04c6145a4f3b4ece7f3d5487a1ff920678e7b46ced1577b3b79a4f26fd663366230346463656532363032373362643066656330626438",
@@ -324,7 +328,7 @@
 "src": "assets/logos/tribhuvan.png"
 },
 "tsinghua": {
-"from": "https://www.tsinghua.edu.cn/favicon.ico",
+"from": "https://icons.duckduckgo.com/ip3/www.tsinghua.edu.cn.ico",
 "src": "assets/logos/tsinghua.ico"
 },
 "uba": {
@@ -359,13 +363,17 @@
 "from": "https://www.unom.ac.in/image/data/univ.png",
 "src": "assets/logos/unom.png"
 },
+"upd": {
+"from": "https://icons.duckduckgo.com/ip3/upd.edu.ph.ico",
+"src": "assets/logos/upd.png"
+},
 "uppsala": {
 "from": "https://www.uu.se/images/18.8f4a58d179fad1fc83e8b/1623955821861/apple-icon-144x144.png",
 "src": "assets/logos/uppsala.png"
 },
 "usp": {
-"from": "https://www5.usp.br/favicon.ico",
-"src": "assets/logos/usp.ico"
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Webysther_20160310_-_Logo_USP.svg/330px-Webysther_20160310_-_Logo_USP.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"src": "assets/logos/usp.png"
 },
 "usp-fiji": {
 "from": "https://icons.duckduckgo.com/ip3/www.usp.ac.fj.ico",

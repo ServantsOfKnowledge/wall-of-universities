@@ -56,8 +56,8 @@
 "src": "assets/logos/charles.png"
 },
 "chula": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/CU_sub-logo.svg/330px-CU_sub-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-"src": "assets/logos/chula.png"
+"from": "https://web-cdn.chula.ac.th/web-dev/2026/07/favicon-1-300x300.webp",
+"src": "assets/logos/chula.webp"
 },
 "coimbra": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Seal_of_the_University_of_Coimbra.svg/330px-Seal_of_the_University_of_Coimbra.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -188,7 +188,7 @@
 "src": "assets/logos/leiden.png"
 },
 "makerere": {
-"from": "https://icons.duckduckgo.com/ip3/www.mak.ac.ug.ico",
+"from": "https://www.mak.ac.ug/themes/custom/makunika/favicon.ico",
 "src": "assets/logos/makerere.ico"
 },
 "malu": {
@@ -308,7 +308,7 @@
 "src": "assets/logos/sydney.png"
 },
 "tcd": {
-"from": "https://icons.duckduckgo.com/ip3/www.tcd.ie.ico",
+"from": "https://www.tcd.ie/favicon.ico?v=3",
 "src": "assets/logos/tcd.ico"
 },
 "tec": {
@@ -360,7 +360,7 @@
 "src": "assets/logos/unam.png"
 },
 "unom": {
-"from": "https://www.unom.ac.in/image/data/univ.png",
+"from": "https://icons.duckduckgo.com/ip3/www.unom.ac.in.ico",
 "src": "assets/logos/unom.png"
 },
 "upd": {

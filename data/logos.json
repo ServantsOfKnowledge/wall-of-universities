@@ -24,7 +24,7 @@
 "src": "assets/logos/auckland.svg"
 },
 "azhar": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Al-Azhar_University_logo.svg/330px-Al-Azhar_University_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"from": "https://www.azhar.edu.eg/al_azhar_favicon_assets/apple-touch-icon.png",
 "src": "assets/logos/azhar.png"
 },
 "berkeley": {
@@ -40,7 +40,7 @@
 "src": "assets/logos/bologna.ico"
 },
 "bori": {
-"from": "https://icons.duckduckgo.com/ip3/www.bori.ac.in.ico",
+"from": "https://bori.ac.in/wp-content/uploads/2022/03/bori-favicon.ico",
 "src": "assets/logos/bori.ico"
 },
 "cambridge": {
@@ -184,7 +184,7 @@
 "src": "assets/logos/kyoto.png"
 },
 "leiden": {
-"from": "https://www.universiteitleiden.nl/design-1.0/assets/icons/icon-180px.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/UniversiteitLeidenLogo.svg/330px-UniversiteitLeidenLogo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/leiden.png"
 },
 "makerere": {
@@ -216,7 +216,7 @@
 "src": "assets/logos/msu.ico"
 },
 "mu": {
-"from": "https://mu.ac.in/images/apple-touch-icon-144x144.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/University_of_Mumbai_wordmark.svg/330px-University_of_Mumbai_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/mu.png"
 },
 "mysore": {
@@ -236,7 +236,7 @@
 "src": "assets/logos/nlsiu.png"
 },
 "nus": {
-"from": "https://icons.duckduckgo.com/ip3/www.nus.edu.sg.ico",
+"from": "https://www.nus.edu.sg/Cwp/NUS/Html/base/images/favicon.ico",
 "src": "assets/logos/nus.ico"
 },
 "openuk": {
@@ -292,7 +292,7 @@
 "src": "assets/logos/sanmarcos.ico"
 },
 "snu": {
-"from": "https://en.snu.ac.kr/_skin/eng/layout/image/mobileicon.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Seoul_national_university_logotype.svg/330px-Seoul_national_university_logotype.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/snu.png"
 },
 "sorbonne": {
@@ -344,7 +344,7 @@
 "src": "assets/logos/uchicago.png"
 },
 "uchile": {
-"from": "https://uchile.cl/.resources/portal-uchile/favicon/apple-touch-icon.png",
+"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Coat_of_arms_of_the_University_of_Chile_%28previous_official_version%29.svg/330px-Coat_of_arms_of_the_University_of_Chile_%28previous_official_version%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/uchile.png"
 },
 "ucla": {
@@ -360,7 +360,7 @@
 "src": "assets/logos/unam.png"
 },
 "unom": {
-"from": "https://icons.duckduckgo.com/ip3/www.unom.ac.in.ico",
+"from": "https://www.unom.ac.in/image/data/univ.png",
 "src": "assets/logos/unom.png"
 },
 "upd": {
@@ -368,15 +368,15 @@
 "src": "assets/logos/upd.png"
 },
 "uppsala": {
-"from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Uppsala_universitet_logo.jpg/330px-Uppsala_universitet_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-"src": "assets/logos/uppsala.jpg"
+"from": "https://www.uu.se/images/18.8f4a58d179fad1fc83e8b/1623955821861/apple-icon-144x144.png",
+"src": "assets/logos/uppsala.png"
 },
 "usp": {
 "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Webysther_20160310_-_Logo_USP.svg/330px-Webysther_20160310_-_Logo_USP.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
 "src": "assets/logos/usp.png"
 },
 "usp-fiji": {
-"from": "https://icons.duckduckgo.com/ip3/www.usp.ac.fj.ico",
+"from": "https://www.usp.ac.fj/wp-content/uploads/2020/07/cropped-Favicon-1-180x180.png",
 "src": "assets/logos/usp-fiji.png"
 },
 "ust": {
@@ -392,7 +392,7 @@
 "src": "assets/logos/uwi.ico"
 },
 "vienna": {
-"from": "https://www.univie.ac.at/_assets/12d6b27de3745b4c3b247e6ea4f9bbcc/Icons/Favicons/apple-touch-icon.png?1797517632",
+"from": "https://www.univie.ac.at/_assets/12d6b27de3745b4c3b247e6ea4f9bbcc/Icons/Favicons/apple-touch-icon.png?1797517614",
 "src": "assets/logos/vienna.png"
 },
 "visva": {
